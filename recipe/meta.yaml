@@ -3,7 +3,7 @@
 
 package:
   name: r-vcfr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8688fc96836f3127211f886715713808b385b458b3c8f7eb1d49521da2b8663e
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
